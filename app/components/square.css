@@ -1,0 +1,28 @@
+.jump{
+    animation: jump 2s infinite ;
+}
+@keyframes jump{
+    0% { transform: scale(1) }
+    50% { transform: scale(0.5) }
+    100% { transform: scale(1) }
+}
+
+.swing{
+    animation: swing 1s infinite ;
+}
+@keyframes swing{
+    0% { transform: rotate(0deg) }
+    25% { transform: rotate(55deg) }
+    50% { transform: rotate(0deg) }
+    75% { transform: rotate(-55deg)}
+    100% { transform: rotate(0deg) }
+}
+
+.blinking{
+    animation: blinking 2s infinite ;
+}
+@keyframes blinking{
+    0% { opacity: 1 }
+    50% { opacity: 0.2 }
+    100% { opacity: 1}
+}
