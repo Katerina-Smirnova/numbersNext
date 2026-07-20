@@ -1,19 +1,17 @@
 "use client"
 
-import {useReducer} from "react";
+import { useReducer} from "react";
 import Grid from './grid'
-import {generatorLevel} from "./generatorLevel.js";
+import {generatorLevel} from "../settings/generatorLevel";
 
-const firstGeneration = generatorLevel(1)
+export default function Game({ initialLevel }) {
 
-const initialLevel ={
-    numberLevel: 1,
-    correctNumber: firstGeneration.number,
-    grid: firstGeneration.grid,
-}
-
-export default function Game() {
-    const [level, dispatch] = useReducer(levelReducer,initialLevel)
+    const [level, dispatch] = useReducer(levelReducer,
+        {
+            numberLevel: 1,
+            correctNumber: initialLevel.number,
+            grid: initialLevel.grid,
+        })
     return (
         <>
             <p>Найдите указанное число: {level.correctNumber}</p>
